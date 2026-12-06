@@ -1,0 +1,8 @@
+{
+  "name": "giky-media-review",
+  "engineVersion": "v0.21.12",
+  "sdk": {
+    "source": "python"
+  },
+  "source": "."
+}
